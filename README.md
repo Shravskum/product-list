@@ -2,6 +2,12 @@
 
 A Next.js product catalog with category filtering, infinite scrolling, and a responsive promotional banner.
 
+<img width="959" height="472" alt="image" src="https://github.com/user-attachments/assets/1a304690-94b8-40b5-ad2b-012869aa090e" />
+
+<img width="959" height="407" alt="image" src="https://github.com/user-attachments/assets/9943acfe-64a1-409e-b453-e25e6687bb2e" />
+
+
+
 ## Local setup
 
 Install Node.js 24 with npm. The browser needs internet access to fetch products, categories, and images from [Fake Store API](https://fakestoreapi.com). No API key, environment file, or local database is required.
